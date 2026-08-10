@@ -1,0 +1,14 @@
+[project]
+name = "rpclat-probe"
+version = "0.1.0"
+description = "JSON-RPC latency and block freshness probe."
+requires-python = ">=3.10"
+authors = [{ name = "Sander Weber" }]
+dependencies = []
+
+[project.scripts]
+rpclat = "rpclat:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
